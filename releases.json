@@ -1,5 +1,85 @@
 [
   {
+    "tag_name": "v1.3.3",
+    "name": "v1.3.3",
+    "published_at": "2026-12-12T11:35:36Z",
+    "html_url": "https://github.com/rizzonicola/Scripta/releases/tag/v1.3.3",
+    "assets": [
+      {
+        "name": "Scripta-1.3.3-27.aab",
+        "size": 85232043,
+        "digest": "sha256:6d407937f7ef99a40e4ea01b13728a24d23838922521ac55808477dfd9b8080d",
+        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v1.3.3/Scripta-1.3.3-27.aab"
+      },
+      {
+        "name": "Scripta-arm64-v8a.apk",
+        "size": 34745603,
+        "digest": "sha256:ecf074b60cc54e5a85869978fd00add06fe9d34ef76047cf83d8d114573f82e2",
+        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v1.3.3/Scripta-arm64-v8a.apk"
+      },
+      {
+        "name": "Scripta-armeabi-v7a.apk",
+        "size": 31220819,
+        "digest": "sha256:5c0df2af23ebef5f5a759708da9e55407264b65fde89e3fc743133f81abcb5da",
+        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v1.3.3/Scripta-armeabi-v7a.apk"
+      },
+      {
+        "name": "Scripta-ios-unsigned.ipa",
+        "size": 16971500,
+        "digest": "sha256:6d10a15744687f888a1ddbf2c35e972cd51418d5e85398d92f864f01e93fad4e",
+        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v1.3.3/Scripta-ios-unsigned.ipa"
+      },
+      {
+        "name": "Scripta-linux-x64.tar.gz",
+        "size": 19964063,
+        "digest": "sha256:a5cf11f3c8b5746057b4815d35cb8cc2cf4776a5748eeac705d409d02309e1ec",
+        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v1.3.3/Scripta-linux-x64.tar.gz"
+      },
+      {
+        "name": "Scripta-macos-universal.dmg",
+        "size": 47593146,
+        "digest": "sha256:2d0454f6a0c59b1b9a419e4a8c904f2dd0a75c691b69573ca5973d0136a5f181",
+        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v1.3.3/Scripta-macos-universal.dmg"
+      },
+      {
+        "name": "Scripta-macos-universal.zip",
+        "size": 42087603,
+        "digest": "sha256:042e5ab238686241848ea20d774ed9e08796b21077e1cf764b7824a759423ab9",
+        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v1.3.3/Scripta-macos-universal.zip"
+      },
+      {
+        "name": "Scripta-universal.apk",
+        "size": 95819641,
+        "digest": "sha256:10f994758e1b084d0868d7138b96d8c0d6ed798bedd8abe9eafe45461454a2ea",
+        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v1.3.3/Scripta-universal.apk"
+      },
+      {
+        "name": "Scripta-windows-arm64-setup.exe",
+        "size": 16848264,
+        "digest": "sha256:a1802f000e6b322e7299199c38443fd77fbb922fd2ab620f3030ff1ba22a7907",
+        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v1.3.3/Scripta-windows-arm64-setup.exe"
+      },
+      {
+        "name": "Scripta-windows-x64-setup.exe",
+        "size": 17736607,
+        "digest": "sha256:bb6f8b9d985a6973460b20db0a7c4ce069721b4e2483bd7a55b3c742620be2a2",
+        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v1.3.3/Scripta-windows-x64-setup.exe"
+      },
+      {
+        "name": "Scripta-x86_64.apk",
+        "size": 36525009,
+        "digest": "sha256:ee7f039b3372ff302d6892c4dc40f5a1515d51b016004968546cf3e2b8563c4e",
+        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v1.3.3/Scripta-x86_64.apk"
+      },
+      {
+        "name": "Scripta.flatpak",
+        "size": 14123280,
+        "digest": "sha256:ac15c47ea5cbb868ceac07d0bc897cd6f5084be2a6a4d90960c1b4e70c25389e",
+        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v1.3.3/Scripta.flatpak"
+      }
+    ]
+  },
+  {
     "tag_name": "v1.3.2",
     "name": "v1.3.2",
     "published_at": "2026-12-10T10:50:47Z",
@@ -2100,74 +2180,6 @@
         "size": 9593992,
         "digest": "sha256:e6bdcd79017cd0674824f68d92971ac1b604963b462d982b14f30e86461e1d29",
         "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v0.9.6/Scripta.flatpak"
-      }
-    ]
-  },
-  {
-    "tag_name": "v0.9.5",
-    "name": "v0.9.5",
-    "published_at": "2026-10-03T08:00:14Z",
-    "html_url": "https://github.com/rizzonicola/Scripta/releases/tag/v0.9.5",
-    "assets": [
-      {
-        "name": "Scripta-arm64-v8a.apk",
-        "size": 23813427,
-        "digest": "sha256:3fd7a8d9af9bff2bbb220e7c0a3bbe108d5c7999f2d94facc19b5a9fb6925e99",
-        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v0.9.5/Scripta-arm64-v8a.apk"
-      },
-      {
-        "name": "Scripta-armeabi-v7a.apk",
-        "size": 21714043,
-        "digest": "sha256:828f32b966b52b6abd412baea1f1feba9a5b8b754353eb3f854f6c159a0b3ba1",
-        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v0.9.5/Scripta-armeabi-v7a.apk"
-      },
-      {
-        "name": "Scripta-ios-unsigned.ipa",
-        "size": 10384565,
-        "digest": "sha256:118dff454c046fc19525427767597d85b47a98c48d032209148f73e83e3a960b",
-        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v0.9.5/Scripta-ios-unsigned.ipa"
-      },
-      {
-        "name": "Scripta-macos-universal.dmg",
-        "size": 27095200,
-        "digest": "sha256:1f744bfb2899266200ae177fc1967f7b24394e113d084d3b564a232d46c42d37",
-        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v0.9.5/Scripta-macos-universal.dmg"
-      },
-      {
-        "name": "Scripta-macos-universal.zip",
-        "size": 23835884,
-        "digest": "sha256:a7368f257a42501b6158ded83b32c676675ab431c0f325464e21c984eecd4362",
-        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v0.9.5/Scripta-macos-universal.zip"
-      },
-      {
-        "name": "Scripta-universal.apk",
-        "size": 67880553,
-        "digest": "sha256:4a4697e1d8fa667c5f0d56ca834c28ce6452ef8c97f0fc821b99efa8a352ab84",
-        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v0.9.5/Scripta-universal.apk"
-      },
-      {
-        "name": "Scripta-windows-arm64-setup.exe",
-        "size": 12695994,
-        "digest": "sha256:f23d818934ac5b7ea6bf79650a0cceb7a7ca2d3a4bfd3445ffe246a70fedc0ee",
-        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v0.9.5/Scripta-windows-arm64-setup.exe"
-      },
-      {
-        "name": "Scripta-windows-x64-setup.exe",
-        "size": 13327353,
-        "digest": "sha256:36613ec72970c1edb643474a0be9fb5c10df553e9e8af4bce5ffc6a5dbfd11fb",
-        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v0.9.5/Scripta-windows-x64-setup.exe"
-      },
-      {
-        "name": "Scripta-x86_64.apk",
-        "size": 25347079,
-        "digest": "sha256:f9f8136848287c4d06120c98ec37caace375aabf7b59af3fe65bdb8f57b44a04",
-        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v0.9.5/Scripta-x86_64.apk"
-      },
-      {
-        "name": "Scripta.flatpak",
-        "size": 9593488,
-        "digest": "sha256:e3e3b97ad56b7987dd42687b179a345df4db3e0015ae3841eda60c31ce5219bd",
-        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v0.9.5/Scripta.flatpak"
       }
     ]
   }
