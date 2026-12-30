@@ -42,6 +42,18 @@
         "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v1.3.7/Scripta-linux-x64.tar.gz"
       },
       {
+        "name": "Scripta-macos-universal.dmg",
+        "size": 47752234,
+        "digest": "sha256:c3e87ae1fab893ee9230ef7b580ecb9b5935c9bb4e1009593ce46e413752f649",
+        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v1.3.7/Scripta-macos-universal.dmg"
+      },
+      {
+        "name": "Scripta-macos-universal.zip",
+        "size": 42467474,
+        "digest": "sha256:75d2d1b19f5011a06251d26fede8572eda7567c5acbdd41d8d95238a3ff501c4",
+        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v1.3.7/Scripta-macos-universal.zip"
+      },
+      {
         "name": "Scripta-universal.apk",
         "size": 96541181,
         "digest": "sha256:d45d38098133cf1b6518fdcfc9b4f2c58d5d8e54c79f2b6cb3bd49e46e254931",
