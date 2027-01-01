@@ -36,6 +36,12 @@
         "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v1.3.7/Scripta-armeabi-v7a.apk"
       },
       {
+        "name": "Scripta-ios-unsigned.ipa",
+        "size": 17071538,
+        "digest": "sha256:57a7d337303eacbdab3d7199ba8669cc45838a3d3bd0c28ace48c4fefb0093cd",
+        "browser_download_url": "https://github.com/rizzonicola/Scripta/releases/download/v1.3.7/Scripta-ios-unsigned.ipa"
+      },
+      {
         "name": "Scripta-linux-x64.tar.gz",
         "size": 20070447,
         "digest": "sha256:832d787e0d1257f484a97825de5ec774f9f9aceb7698d008cf45b7ea6cb21bd0",
